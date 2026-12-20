@@ -1,6 +1,5 @@
 streamlit
-Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
-Scikit-learn version: 1.6.1
-NumPy version: 2.4.6
-Joblib version: 1.6.0
+numpy==2.4.6
 pillow
+joblib==1.6.0
+scikit-learn==1.6.1
